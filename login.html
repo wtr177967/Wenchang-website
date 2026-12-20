@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Wenchang School · Sign in</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+<div class="blob b1"></div><div class="blob b2"></div>
+<div class="blob b3"></div><div class="blob b4"></div>
+
+<div class="login-card">
+  <div class="logo">WS</div>
+  <h1>Wenchang School</h1>
+  <p class="sub">Sign in to share your school life</p>
+
+  <form id="loginForm" autocomplete="off">
+    <input type="text" id="username" placeholder="Username" autocomplete="off" autocapitalize="none" spellcheck="false">
+    <input type="password" id="password" placeholder="Password" autocomplete="new-password">
+    <button type="submit" id="loginBtn">Sign in</button>
+  </form>
+
+  <div class="err" id="err"></div>
+  <p class="note">Use your school account to continue.</p>
+  <button class="clear-link" id="clearLogin">Clear local data</button>
+</div>
+
+<script src="app.js"></script>
+<script>
+document.getElementById('loginForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var u = document.getElementById('username').value.trim();
+  var p = document.getElementById('password').value;
+  var err = document.getElementById('err');
+  if (!u || !p) { err.textContent = 'Please fill in both fields.'; return; }
+  var ok = WC.login(u, p);
+  if (ok) { location.href = 'index.html'; }
+  else { err.textContent = 'Wrong username or password.'; }
+});
+
+document.getElementById('clearLogin').onclick = function () {
+  if (confirm('Clear all local data on this device?')) WC.clearAll();
+};
+</script>
+</body>
+</html>

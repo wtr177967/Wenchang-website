@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Wenchang School</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="guard" id="guard">Checking your sign-in…</div>
+
+<header class="topbar">
+  <div class="brand"><span class="mini-logo">WS</span> Wenchang School</div>
+  <div class="right">
+    <button class="me" id="meBtn"><span class="dot"></span><span id="meName">…</span></button>
+    <button class="logout" id="logoutBtn">Log out</button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="sun"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div>
+  <div class="hill h1"></div><div class="hill h2"></div>
+  <div class="hero-text">
+    <h2 id="welcome">Welcome back!</h2>
+    <p>Share your school life in English</p>
+  </div>
+</div>
+
+<main class="feed-wrap">
+  <section class="composer">
+    <div class="comp-head">
+      <div class="avatar sm" id="compAvatar">?</div>
+      <textarea id="postText" maxlength="2000" placeholder="What's new at school? Write in English..."></textarea>
+    </div>
+    <div class="comp-foot">
+      <label class="photo-btn">📷 Add photos
+        <input type="file" id="photoInput" accept="image/*" multiple hidden>
+      </label>
+      <span class="count" id="count">0 / 2000</span>
+      <button class="post-btn" id="postBtn">🚀 Post</button>
+    </div>
+    <div class="previews" id="previews"></div>
+  </section>
+
+  <div id="feed"></div>
+  <p class="empty" id="emptyTip">No posts yet. Be the first to share something!</p>
+</main>
+
+<div class="lightbox" id="lightbox"><img id="lbImg" alt=""></div>
+
+<div class="modal" id="avatarModal">
+  <div class="modal-card">
+    <h3>Change avatar</h3>
+    <div class="emoji-row" id="emojiRow"></div>
+    <label class="upload-btn">📷 Upload photo
+      <input type="file" id="avatarFile" accept="image/*" hidden>
+    </label>
+    <button class="danger" id="clearAvatars">🗑 Clear all local data</button>
+    <button class="cancel" id="closeModal">Cancel</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+<script>
+try { WC.initPage(); } catch (err) { alert('Init error: ' + err.message); }
+</script>
+</body>
+</html>
