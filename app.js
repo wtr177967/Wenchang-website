@@ -1,10 +1,18 @@
 var WC = (function () {
 
   var ACCOUNTS = [
-    { id: 'student1', pwd: '111', name: 'Bob',    role: 'Student' },
-    { id: 'student2', pwd: '111', name: 'Li Mei', role: 'Student' },
-    { id: 'teacher1', pwd: '222', name: 'Ms Lee', role: 'Teacher' },
-    { id: 'admin1',   pwd: '333', name: 'Admin',  role: 'Admin'   }
+    { id: 'student1', pwd: '111', name: 'Li Muze', role: 'Student' },
+    { id: 'student2', pwd: '111', name: 'Liu Zihan', role: 'Student' },
+    { id: 'student3', pwd: '111', name: 'Li Muze', role: 'Student' },
+    { id: 'student4', pwd: '111', name: 'Liu Ronghan', role: 'Student' },
+    { id: 'student5', pwd: '111', name: 'Feng Zino', role: 'Student' },
+    { id: 'student6', pwd: '111', name: 'Wang Wei', role: 'Student' },
+    { id: 'student7', pwd: '111', name: 'Zhong Zixuan', role: 'Student' },
+    { id: 'student8', pwd: '111', name: 'Miao Jialin', role: 'Student' },
+    { id: 'student9', pwd: '111', name: 'Ding Sinian', role: 'Student' },
+    { id: 'student10', pwd: '111', name: 'Sun Yichen', role: 'Student' },
+    { id: 'teacher', pwd: '222', name: 'Ms Zhang', role: 'Teacher' },
+    { id: 'admin1', pwd: 'X X XXX,O O OOO', name: 'Wang Taorun', role: 'Admin' }
   ];
 
   var K_USER = 'wc_user', K_POSTS = 'wc_posts', K_AV = 'wc_avatars';
